@@ -7,11 +7,11 @@ DanceRevolution is a game where users will use the up, down, left, and right arr
 # Functionality & MVP 
 
 In DanceRevolution, users will be able to: 
-- [ ] choose a difficulty setting 
-- [ ] choose a song to play to
-- [ ] mute the music 
-- [ ] pause or start a game 
-- [ ] follow a pattern of steps to the music with the arrow keys 
+- [ ] Choose a difficulty setting 
+- [ ] Choose a song to play to
+- [ ] Mute the music 
+- [ ] Pause or start a game 
+- [ ] Follow a pattern of steps to the music with the arrow keys 
 
 # Wireframes 
 
@@ -34,16 +34,17 @@ DanceRevolution will use the following technologies:
 - Vanilla Javascript for structure and game logic 
 - `HTML5 Canvas` for creation of arrow keys and a background canvas 
 
-`arrows.js`: will handle holding the arrows for the game and dispensing them at the proper times
-`game.js`: will handle the game logic and keep track of a players combos and points
+`arrows.js`: Will handle holding the arrows for the game and dispensing them at the proper times
+`game.js`: Will handle the game logic and keep track of a players combos and points
+
 
 # Implementation Timeline
 
 ## Day 1:
 
-- [ ] Set up canvas, and arrows dimensions 
-- [ ] Set up users arrows pad at the bottom of the screen 
-- [ ] Research how to get the arrows to fall into the users arrows pad from the top of the screen 
+- [ ] Set up canvas and arrow dimensions 
+- [ ] Set up user's arrows pad at the bottom of the screen 
+- [ ] Research how to get the arrows to fall into the user's arrows pad from the top of the screen 
 
 ## Day 2: 
 - [ ] Complete the functionality of music for the app 
@@ -51,7 +52,7 @@ DanceRevolution will use the following technologies:
 
 ## Day 3: 
 - [ ] Complete functionality of allowing users to interact with the falling arrows, gaining points when hitting their arrow in sync with a falling one. 
-- [ ] Complete functionality of a users score and combos appearing on the right of the screen. 
+- [ ] Complete functionality of the user's score and combos appearing on the right of the screen. 
 
 ## day 4: 
 - [ ] Complete three songs 
@@ -63,4 +64,4 @@ DanceRevolution will use the following technologies:
 
 # Bonus Features 
 - [ ] Pop up modal for a user to choose a difficulty 
-- [ ] 6 different songs and to choose from 
+- [ ] 6 different songs to choose from 
