@@ -1,3 +1,5 @@
+# DanceRevolution
+
 # Background and Overview 
 
 DanceRevolution is a game where users will use the up, down, left, and right arrows to follow a pattern of steps that go to the beat of the music. 
