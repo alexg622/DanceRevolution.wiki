@@ -13,15 +13,17 @@ In DanceRevolution, users will be able to:
 
 # Wireframes 
 
-DanceRevolution will be a single page app where the users can mute the music by clicking the button on the top left of the screen.
+DanceRevolution will be an app where the user can mute the music by clicking the button on the top left of the screen.
 
-Users will have there score and combos displayed at the top right of the screen. 
+Users will have their score and combos displayed at the top right of the screen. 
 
 there will be an up, down, left, and right arrow at the bottom of the screen in the middle of the page. Arrows will fall down onto the dance pad and users will have to press the corresponding button to the arrow at the right time to receive a point. 
 
-On the left of the screen users can select a song and a difficulty setting for that song. 
+Users will be able to select a song and difficulty level.  
 
 ![](https://github.com/alexg622/DanceRevolution/blob/master/DanceRevoultion2.png?raw=true)
+
+![](https://github.com/alexg622/DanceRevolution/blob/master/DanceRevolution1.png?raw=true)
 
 # Architecture and Technologies 
 
