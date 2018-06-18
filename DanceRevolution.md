@@ -21,6 +21,8 @@ there will be an up, down, left, and right arrow at the bottom of the screen in 
 
 On the left of the screen users can select a song and a difficulty setting for that song. 
 
+![](https://github.com/alexg622/DanceRevolution/blob/master/DanceRevoultion2.png?raw=true)
+
 # Architecture and Technologies 
 
 DanceRevolution will use the following technologies: 
